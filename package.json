@@ -1,0 +1,13 @@
+{
+  "name": "events",
+  "version": "0.1.0",
+  "description": "node:events-shaped EventEmitter for the SEVM stack",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT"
+}
